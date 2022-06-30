@@ -20,7 +20,7 @@ paper: https://link.springer.com/article/10.1007/s12021-022-09581-8<br/>
 link: https://bycycle-tools.github.io/bycycle/  <br/>
 paper:  https://doi.org/10.1152/jn.00273.2019
 
-### BEST Toolbox - interfaces with EEG, EMG, TMS to run flexibly configured but fully automated closed-loop stimulation protocols  <br/>
+### BEST Toolbox - interfaces with EEG, EMG, TMS for closed-loop stimulation protocols  <br/>
 **Matlab**<br/>
 link: https://github.com/umair-hassan/best-toolbox  <br/>
 paper:  https://www.brainstimjrnl.com/article/S1935-861X(21)00832-9/fulltext
