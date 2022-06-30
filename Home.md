@@ -1,15 +1,27 @@
 # Welcome to the specialized-toolboxes wiki!
 
 ### FOOOF - fitting oscillations & one over f<br/>
+**Python (with Matlab wrapper)**<br/>
 link: https://github.com/fooof-tools/fooof <br/>
 paper: https://www.nature.com/articles/s41593-020-00744-x
 
-
-### eBOSC<br/>
+### eBOSC: extended Better OSCillation Detection<br/>
+**Matlab**<br/>
 link: https://github.com/jkosciessa/eBOSC/wiki <br/>
 paper: https://www.sciencedirect.com/science/article/pii/S105381191930922X?via%3Dihub
 
-
 ### IRASA - Irregular-resampling autospectral analysis<br/>
-link (python implementation in another paper): https://link.springer.com/article/10.1007/s12021-022-09581-8<br/>
-paper:
+**Matlab**<br/>
+link (python implementation in another paper): 
+paper: https://link.springer.com/article/10.1007/s12021-022-09581-8<br/>
+
+### bycycle - cycle by cycle analysis of the waveform of oscillations in the time domain <br/>
+**Python**<br/>
+link: https://bycycle-tools.github.io/bycycle/  <br/>
+paper:  https://doi.org/10.1152/jn.00273.2019
+
+### BEST Toolbox - interfaces with EEG, EMG, TMS to run flexibly configured but fully automated closed-loop stimulation protocols  <br/>
+**Matlab**<br/>
+link: https://github.com/umair-hassan/best-toolbox  <br/>
+paper:  https://www.brainstimjrnl.com/article/S1935-861X(21)00832-9/fulltext
+
