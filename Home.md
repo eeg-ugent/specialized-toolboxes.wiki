@@ -20,6 +20,12 @@ paper: https://link.springer.com/article/10.1007/s12021-022-09581-8<br/>
 link: https://bycycle-tools.github.io/bycycle/  <br/>
 paper:  https://doi.org/10.1152/jn.00273.2019
 
+### LIMO EEG: a toolbox for hierarchical LInear MOdeling of ElectroEncephaloGraphic data <br/>
+**Matlab**<br/>
+link: https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki
+paper: https://pubmed.ncbi.nlm.nih.gov/21403915/
+
+
 ### BEST Toolbox - interfaces with EEG, EMG, TMS for closed-loop stimulation protocols  <br/>
 **Matlab**<br/>
 link: https://github.com/umair-hassan/best-toolbox  <br/>
