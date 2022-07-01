@@ -25,6 +25,11 @@ paper:  https://doi.org/10.1152/jn.00273.2019
 link: https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki<br/>
 paper: https://pubmed.ncbi.nlm.nih.gov/21403915/
 
+### ADAM: Amsterdam Decoding And Modeling Toolbox
+**Matlab**<br/>
+link: https://github.com/fahrenfort/ADAM <br/>
+paper (decoding): http://doi.org/10.3389/fnins.2018.00368 <br/>
+paper (forward modeling): https://osf.io/srmt2/ <br/>
 
 ### BEST Toolbox - interfaces with EEG, EMG, TMS for closed-loop stimulation protocols  <br/>
 **Matlab**<br/>
